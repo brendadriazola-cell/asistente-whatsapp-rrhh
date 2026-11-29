@@ -1,0 +1,207 @@
+{
+  "name": "RAG - Carga del corpus en Supabase",
+  "nodes": [
+    {
+      "id": "345c60ba-e26e-40c1-ba3a-e8ce4fd89f04",
+      "name": "Cargar corpus (ejecutar una vez)",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "55938634-f3d4-4b32-b99b-43914da9b39c",
+      "name": "Corpus de la consultora",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        200
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c1",
+              "name": "texto",
+              "value": "# Nexo Talento IT — Base de conocimiento para el asistente de WhatsApp\n\nEste documento reúne la información que el asistente usa para responder consultas abiertas de las empresas. Los datos estructurados (lista de servicios, plazos y precios de referencia) están en la planilla \"Servicios\". Este documento explica cómo trabajamos, qué incluye cada servicio y las condiciones.\n\n---\n\n## 1. Quiénes somos\n\nNexo Talento IT es una consultora de Recursos Humanos especializada en búsqueda y selección de perfiles de tecnología. Trabajamos con empresas de software, fintech, startups, áreas de sistemas de empresas tradicionales y agencias digitales.\n\nCubrimos perfiles de desarrollo (frontend, backend, full stack y mobile), QA manual y automatizado, DevOps y cloud, datos (analistas, ingenieros y científicos de datos), UX/UI y liderazgo técnico (Tech Lead, arquitectos, Engineering Manager y Head of Engineering).\n\nNuestro equipo combina selectoras con experiencia en IT y especialistas técnicos que participan de las evaluaciones. Por eso podemos validar el conocimiento técnico del candidato y no solo su perfil general.\n\nAtendemos de lunes a viernes de 9 a 18 h, hora de Argentina. Fuera de ese horario responde el asistente virtual, y una persona del equipo retoma la conversación el próximo día hábil.\n\n---\n\n## 2. Cómo es un proceso de búsqueda y selección IT\n\nUn proceso completo tiene seis etapas.\n\n1. **Relevamiento del perfil.** Hacemos una reunión de 30 a 45 minutos con la empresa para definir el rol, el seniority, las tecnologías obligatorias y deseables, la modalidad de trabajo, la banda salarial y la cultura del equipo. Si la empresa no tiene la descripción del puesto, la armamos juntos.\n2. **Búsqueda.** Combinamos nuestra base de candidatos, LinkedIn, comunidades técnicas y referidos. No publicamos el nombre de la empresa si ella prefiere mantener la búsqueda confidencial.\n3. **Screening automatizado y entrevista con una selectora.** Cada postulante pasa primero por un screening automatizado: un sistema con IA compara su CV con el perfil definido y le asigna un puntaje. Solo quienes superan ese filtro pasan a una entrevista con una selectora, que evalúa la experiencia, la motivación, las expectativas salariales, la disponibilidad y el nivel de inglés cuando el puesto lo requiere.\n4. **Evaluación técnica.** Un especialista del área hace una entrevista técnica y, según el perfil, una prueba práctica corta. No pedimos pruebas de más de dos horas porque los buenos candidatos abandonan el proceso.\n5. **Terna final.** Presentamos a la empresa tres candidatos con un informe de cada uno: experiencia, resultado técnico, fortalezas, puntos a tener en cuenta y expectativa salarial.\n6. **Acompañamiento hasta el ingreso.** Coordinamos las entrevistas con la empresa, acompañamos la oferta y la negociación y hacemos seguimiento durante el período de garantía.\n\nDurante todo el proceso la empresa recibe un informe de avance semanal.\n\n---\n\n## 3. Qué necesita aportar la empresa\n\nPara que la búsqueda avance en los plazos estimados, pedimos:\n\n- Una persona de contacto que pueda tomar decisiones sobre el perfil.\n- Una banda salarial definida. Sin una banda salarial realista, los plazos se alargan.\n- Devolución sobre los candidatos presentados dentro de los 3 días hábiles.\n- Disponibilidad para hacer las entrevistas finales dentro de la semana en que se presenta la terna.\n\nSi la empresa tarda en dar devolución o cambia el perfil durante la búsqueda, el plazo se recalcula.\n\n---\n\n## 4. Detalle de los servicios\n\n### Búsqueda y selección IT\nEs el servicio más elegido. Incluye todas las etapas del proceso descripto arriba. Es pago por éxito: la empresa paga únicamente si incorpora a un candidato presentado por nosotros. Es ideal para perfiles junior, semi senior y senior de desarrollo, QA, DevOps, datos y UX/UI.\n\n### Hunting de perfiles senior y líderes\nEs para perfiles escasos o estratégicos, como Tech Lead, arquitecto o Head of Engineering. En lugar de esperar postulaciones, contactamos de forma directa a profesionales que hoy están trabajando y no buscan empleo activamente. Es un proceso más largo y más artesanal, por eso tiene un anticipo al inicio. Incluye un análisis del mercado salarial del rol.\n\n### Búsquedas masivas\nEs para empresas que necesitan cubrir varias posiciones del mismo perfil en simultáneo, por ejemplo al abrir un equipo nuevo o al armar un programa de trainees. Organizamos el proceso por etapas grupales y trabajamos con un tablero compartido de avance. El precio por posición baja a medida que aumenta la cantidad de posiciones.\n\n### Evaluación técnica de candidatos\nEs para empresas que ya tienen candidatos propios (por ejemplo, referidos o postulantes de su web) pero no cuentan con alguien que los evalúe técnicamente. Un especialista hace una entrevista técnica y una prueba práctica, y entrega un informe con el nivel real del candidato y una recomendación.\n\n### Staff augmentation\nLa consultora contrata al profesional y este trabaja para la empresa cliente, integrado a su equipo. La empresa paga un abono mensual y no se ocupa de la relación laboral ni de la liquidación de sueldos. Sirve para proyectos con fecha de fin, para cubrir picos de trabajo o para probar un rol antes de abrir una posición fija.\n\n---\n\n## 5. Garantías\n\n- **Búsqueda y selección IT y Hunting:** si la persona incorporada se va o la empresa decide desvincularla dentro de los 90 días, hacemos una nueva búsqueda sin costo.\n- **Búsquedas masivas:** la garantía es de 60 días por posición.\n- **Staff augmentation:** si el profesional deja el proyecto, lo reemplazamos sin costo durante todo el contrato.\n- **Evaluación técnica:** no tiene garantía, porque la decisión de contratación es de la empresa.\n\nLa garantía no aplica si la desvinculación se debe a una reestructuración de la empresa, al cierre del puesto, o si la empresa no respeta las condiciones ofrecidas al candidato o le modifica las funciones o la modalidad de trabajo acordadas. La garantía cubre un reemplazo por posición.\n\n---\n\n## 6. Condiciones comerciales generales\n\n- Los precios de referencia son orientativos. La propuesta formal la prepara un asesor comercial después de la reunión de relevamiento.\n- En los servicios con pago por éxito, la factura se emite cuando el candidato firma la oferta, y el pago vence a los 15 días.\n- Facturamos en pesos o en dólares, según lo que convenga a la empresa.\n- Antes de comenzar una búsqueda firmamos un acuerdo de servicio con los alcances, el honorario y la garantía.\n- Si la empresa cancela una búsqueda de hunting ya iniciada, el anticipo no se reintegra porque cubre el trabajo de mapeo realizado.\n\n---\n\n## 7. Confidencialidad y datos\n\n- Podemos hacer búsquedas confidenciales, sin revelar el nombre de la empresa a los candidatos hasta la etapa final.\n- Firmamos acuerdos de confidencialidad cuando la empresa lo solicita.\n- Tratamos los datos de los candidatos según la Ley 25.326 de Protección de Datos Personales de Argentina. Los CVs se comparten solo con la empresa para la que fueron presentados.\n- El asistente de WhatsApp no solicita CVs, documentos ni datos sensibles.\n\n---\n\n## 8. Alcance geográfico y modalidades\n\n- En Argentina buscamos talento para puestos remotos, híbridos y presenciales.\n- En Uruguay, Chile, Colombia y México buscamos talento solo para posiciones remotas.\n\n---\n\n## 9. Preguntas frecuentes de empresas\n\n**¿Cuánto tarda una búsqueda?**\nDepende del perfil. Un perfil junior o semi senior suele cubrirse en 3 a 5 semanas. Los perfiles senior escasos o los de liderazgo pueden llevar de 4 a 8 semanas. El plazo empieza a contar desde la reunión de relevamiento.\n\n**¿Pago algo si no contrato a nadie?**\nEn Búsqueda y selección IT, no: es pago por éxito. En Hunting se abona un anticipo del 30 % al inicio, que se descuenta del honorario final.\n\n**¿Qué pasa si el candidato no funciona?**\nSi la persona se va o se la desvincula dentro del período de garantía, hacemos la búsqueda de reemplazo sin costo.\n\n**¿Pueden buscar perfiles con inglés?**\nSí. Evaluamos el nivel de inglés con una entrevista en ese idioma cuando el puesto lo requiere.\n\n**¿Pueden ayudarme a definir cuánto pagar?**\nSí. En la reunión de relevamiento compartimos referencias salariales del mercado para el perfil. En el servicio de Hunting entregamos un análisis salarial más completo.\n\n**¿Trabajan con startups o empresas chicas?**\nSí. Muchas de nuestras empresas clientes contratan su primer perfil técnico con nosotros. En esos casos también ayudamos a definir qué perfil conviene incorporar primero.\n\n**¿Puedo ver los candidatos antes de la terna?**\nSí. Si la empresa lo prefiere, compartimos los perfiles a medida que pasan la evaluación técnica, para acelerar las entrevistas.\n\n**¿Cómo empiezo?**\nCoordinamos una reunión de relevamiento sin costo. El asistente puede tomar los datos de la búsqueda, y una persona del equipo se comunica para agendarla.\n\n---\n\n## 10. Consultas de candidatos\n\nNexo Talento IT trabaja para empresas, por eso el asistente de WhatsApp no gestiona postulaciones. Las personas que buscan trabajo pueden cargar su CV en la sección \"Trabajá con nosotros\" de la web de la consultora. Cuando se abre una búsqueda compatible con su perfil, una selectora se comunica con ellas.\n",
+              "type": "string"
+            },
+            {
+              "id": "c2",
+              "name": "fuente",
+              "value": "corpus-nexo-talento-it",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "4afccaca-5d70-43f5-aa17-79e6e540114e",
+      "name": "Guardar en Supabase",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
+      "typeVersion": 1.4,
+      "position": [
+        520,
+        200
+      ],
+      "parameters": {
+        "mode": "insert",
+        "tableName": {
+          "__rl": true,
+          "mode": "id",
+          "value": "documents"
+        },
+        "options": {
+          "queryName": "match_documents"
+        }
+      },
+      "credentials": {
+        "supabaseApi": {
+          "id": "K4nWgcuvyGeq6kIv",
+          "name": "Supabase Nexo"
+        }
+      }
+    },
+    {
+      "id": "6240b562-899c-4552-9186-34905489b259",
+      "name": "Embeddings OpenAI",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        448,
+        432
+      ],
+      "parameters": {
+        "model": "text-embedding-3-small"
+      }
+    },
+    {
+      "id": "12e1abc0-6598-47d9-a48d-b4e89be55839",
+      "name": "Preparar documento",
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        576,
+        432
+      ],
+      "parameters": {
+        "dataType": "json",
+        "jsonMode": "expressionData",
+        "jsonData": "={{ $json.texto }}",
+        "textSplittingMode": "custom",
+        "options": {
+          "metadata": {
+            "metadataValues": [
+              {
+                "name": "fuente",
+                "value": "={{ $json.fuente }}"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "9ca84213-3c3c-4c54-abe6-b171539425bf",
+      "name": "Dividir en fragmentos",
+      "type": "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter",
+      "typeVersion": 1,
+      "position": [
+        656,
+        640
+      ],
+      "parameters": {
+        "chunkSize": 800,
+        "chunkOverlap": 100,
+        "options": {
+          "splitCode": "markdown"
+        }
+      }
+    },
+    {
+      "id": "0714e291-8066-4691-85bf-6e4870a9ec8a",
+      "name": "Sticky Note b5ad66bd",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -32,
+        112
+      ],
+      "parameters": {
+        "content": "## Carga del corpus (RAG)\nSe ejecuta a mano una sola vez. Toma el documento de la consultora, lo divide en fragmentos de ~800 caracteres, genera los embeddings con text-embedding-3-small y los guarda en la tabla documents de Supabase (pgvector). Si se modifica el corpus, vaciar la tabla antes de volver a ejecutarlo para no duplicar fragmentos.",
+        "color": 6,
+        "width": 816,
+        "height": 224
+      }
+    }
+  ],
+  "connections": {
+    "Cargar corpus (ejecutar una vez)": {
+      "main": [
+        [
+          {
+            "node": "Corpus de la consultora",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Corpus de la consultora": {
+      "main": [
+        [
+          {
+            "node": "Guardar en Supabase",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Guardar en Supabase",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar documento": {
+      "ai_document": [
+        [
+          {
+            "node": "Guardar en Supabase",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dividir en fragmentos": {
+      "ai_textSplitter": [
+        [
+          {
+            "node": "Preparar documento",
+            "type": "ai_textSplitter",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}
